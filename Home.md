@@ -1,3 +1,3 @@
 # LaMET Agent
 
-## [Chapter1](Chapter1.md)
+## [Chapter1](Chapter1)
